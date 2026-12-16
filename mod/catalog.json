@@ -1,0 +1,216 @@
+{
+  "schema_version": 1,
+  "mods": [
+    {
+      "id": "dlc1-4-extend",
+      "name": "DLC1-4-Extend",
+      "display_name": {
+        "zh_CN": "DLC1-4 补充包",
+        "zh_TW": "DLC1-4 補充包",
+        "en_US": "DLC 1-4 Extension Pack"
+      },
+      "category": "dlc_extend",
+      "description": "Restores retired DLC 1-4 UI/level/fishing/DarkZone assets for 3.6 clients. Enabling this pack automatically unlocks DLC 1-4 era replay.",
+      "version": "DLC1-4",
+      "priority": 20,
+      "expected_file_count": 1,
+      "unlocks_retired_dlc_eras": true,
+      "source": {
+        "type": "github",
+        "url": "https://github.com/dubstream3/MikuSB-Resource/releases/tag/DLC1-4",
+        "repo": "dubstream3/MikuSB-Resource",
+        "label": "GitHub Release"
+      },
+      "online_download": {
+        "enabled": true,
+        "provider": "github",
+        "repo": "dubstream3/MikuSB-Resource",
+        "tag": "DLC1-4",
+        "release_url": "https://github.com/dubstream3/MikuSB-Resource/releases/tag/DLC1-4",
+        "asset_pattern": "^Patch_DLC1-4_Extend.*_P\\.pak$",
+        "download_url": "https://github.com/dubstream3/MikuSB-Resource/releases/download/DLC1-4/Patch_DLC1-4_Extend_100_P.pak",
+        "download_urls": [
+          "https://github.com/dubstream3/MikuSB-Resource/releases/download/DLC1-4/Patch_DLC1-4_Extend_100_P.pak"
+        ],
+        "checksums": {
+          "Patch_DLC1-4_Extend_100_P.pak": {
+            "size": 293352513,
+            "sha256": "bc15603ab940386c573dd1a79f7e18d79698b3bf0354e69152602ee5c0183fd5"
+          }
+        },
+        "placeholder_note": ""
+      },
+      "match": {
+        "file_patterns": [
+          "^Patch_DLC1-4_Extend.*\\.pak$",
+          "^MIKU_DLC14_.*\\.pak$"
+        ],
+        "exclude_file_patterns": [],
+        "content_any_patterns": [
+          "^Game/Content/UI/UMG/DLC[1-4]/",
+          "^Game/Content/Blueprints/LevelTask/Level/DLC[1-4]Level/",
+          "^Game/Content/Settings/dlc/dlc3/fishing/"
+        ],
+        "content_exclude_patterns": [],
+        "min_content_matches": 1
+      }
+    },
+    {
+      "id": "mail-archive",
+      "name": "MailArchive",
+      "display_name": {
+        "zh_CN": "收藏邮件离线恢复包",
+        "zh_TW": "收藏郵件離線恢復包",
+        "en_US": "Offline Favorite Mail Archive"
+      },
+      "category": "mail_archive",
+      "description": "Restores all 247 archived favorite mails (text, original PNG illustrations, and multi-language voice audio) completely offline without CDN access. Automatically selects the CN or Global pak based on your configured client region.",
+      "version": "MailArchive",
+      "priority": 25,
+      "expected_file_count": 1,
+      "unlocks_retired_dlc_eras": false,
+      "source": {
+        "type": "github",
+        "url": "https://github.com/dubstream3/MikuSB-Resource/releases/tag/MailArchive",
+        "repo": "dubstream3/MikuSB-Resource",
+        "label": "GitHub Release"
+      },
+      "online_download": {
+        "enabled": true,
+        "provider": "github",
+        "repo": "dubstream3/MikuSB-Resource",
+        "tag": "MailArchive",
+        "release_url": "https://github.com/dubstream3/MikuSB-Resource/releases/tag/MailArchive",
+        "asset_pattern": "^Patch_Xpand_MailArchive_(CN|Global).*_P\\.pak$",
+        "download_url": "https://github.com/dubstream3/MikuSB-Resource/releases/download/MailArchive/Patch_Xpand_MailArchive_Global_100_P.pak",
+        "download_urls": [
+          "https://github.com/dubstream3/MikuSB-Resource/releases/download/MailArchive/Patch_Xpand_MailArchive_Global_100_P.pak"
+        ],
+        "region_download_urls": {
+          "cn": [
+            "https://github.com/dubstream3/MikuSB-Resource/releases/download/MailArchive/Patch_Xpand_MailArchive_CN_100_P.pak"
+          ],
+          "global": [
+            "https://github.com/dubstream3/MikuSB-Resource/releases/download/MailArchive/Patch_Xpand_MailArchive_Global_100_P.pak"
+          ]
+        },
+        "checksums": {
+          "Patch_Xpand_MailArchive_CN_100_P.pak": {
+            "size": 348149342,
+            "sha256": "1ef62b94022e92e879b2f2af81ca80f7fedce27fe511832625207ed743e7be8c"
+          },
+          "Patch_Xpand_MailArchive_Global_100_P.pak": {
+            "size": 402738366,
+            "sha256": "ac6d6e1e03951f8ad954496cb821ac525b32f44f18e8baa6ef813cd292b99b22"
+          }
+        },
+        "placeholder_note": ""
+      },
+      "match": {
+        "file_patterns": [
+          "^Patch_Xpand_MailArchive_(CN|Global).*\\.pak$"
+        ],
+        "exclude_file_patterns": [],
+        "content_any_patterns": [
+          "^Game/Content/MailArchive/favorMails\\.json$"
+        ],
+        "content_exclude_patterns": [],
+        "min_content_matches": 1
+      }
+    },
+    {
+      "id": "anti-amend",
+      "name": "Snowbreak-AnitAmend",
+      "display_name": {
+        "zh_CN": "反和谐补丁",
+        "zh_TW": "反和諧補丁",
+        "en_US": "Anti-Amend Patch"
+      },
+      "category": "anti_amend",
+      "description": "Snowbreak Anti-Amend multi-module pak suite (Basic / Model / 2D / Plot / Scene / House / Login). Managed as a single toggle.",
+      "version": "2026-12-01",
+      "priority": 30,
+      "expected_file_count": 7,
+      "unlocks_retired_dlc_eras": false,
+      "source": {
+        "type": "github",
+        "url": "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/tag/AntiAmend-2026-12-01-19-16-25",
+        "repo": "dubstream3/Snowbreak-AnitAmend",
+        "label": "GitHub Release"
+      },
+      "online_download": {
+        "enabled": true,
+        "provider": "github",
+        "repo": "dubstream3/Snowbreak-AnitAmend",
+        "tag": "AntiAmend-2026-12-01-19-16-25",
+        "release_url": "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/tag/AntiAmend-2026-12-01-19-16-25",
+        "asset_pattern": "^Patch_Xpand_AntiAmend_.*_P\\.pak$",
+        "download_url": "",
+        "download_urls": [
+          "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-2026-12-01-19-16-25/Patch_Xpand_AntiAmend_2D-WindowsNoEditor_100_P.pak",
+          "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-2026-12-01-19-16-25/Patch_Xpand_AntiAmend_Basic-Universal_100_P.pak",
+          "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-2026-12-01-19-16-25/Patch_Xpand_AntiAmend_House-Universal_100_P.pak",
+          "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-2026-12-01-19-16-25/Patch_Xpand_AntiAmend_Login-Universal_100_P.pak",
+          "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-2026-12-01-19-16-25/Patch_Xpand_AntiAmend_Model-WindowsNoEditor_100_P.pak",
+          "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-2026-12-01-19-16-25/Patch_Xpand_AntiAmend_Plot-Universal_100_P.pak",
+          "https://github.com/dubstream3/Snowbreak-AnitAmend/releases/download/AntiAmend-2026-12-01-19-16-25/Patch_Xpand_AntiAmend_Scene-Universal_100_P.pak"
+        ],
+        "checksums": {
+          "Patch_Xpand_AntiAmend_2D-WindowsNoEditor_100_P.pak": {
+            "size": 34186774,
+            "sha256": "5cb88f762eb6d9b9aee742d5b47b77a5f3daad8b34e0e8010b6e15f4f517b170"
+          },
+          "Patch_Xpand_AntiAmend_Basic-Universal_100_P.pak": {
+            "size": 26282,
+            "sha256": "be80626f9c49219c7877d4372db3775cb22b027d02b0633eba6b43b55e00fbaa"
+          },
+          "Patch_Xpand_AntiAmend_House-Universal_100_P.pak": {
+            "size": 184176,
+            "sha256": "67f5bfb1f51e586c3657f6dac4008ac9320548d8b87ddf49133821d79aa4733e"
+          },
+          "Patch_Xpand_AntiAmend_Login-Universal_100_P.pak": {
+            "size": 2257,
+            "sha256": "616abaf0720090d39edacafdbc0369299c9f39304067a2e3c3dcb28bf614b01e"
+          },
+          "Patch_Xpand_AntiAmend_Model-WindowsNoEditor_100_P.pak": {
+            "size": 211583257,
+            "sha256": "2cbee0cea70ecda69802825cf2f93980a97562399140419b2a46c7a1cfa7d1df"
+          },
+          "Patch_Xpand_AntiAmend_Plot-Universal_100_P.pak": {
+            "size": 2566902,
+            "sha256": "8c66c9052dc4b398342bf500241be261e4e559d047efd5f601212d86d0df9e13"
+          },
+          "Patch_Xpand_AntiAmend_Scene-Universal_100_P.pak": {
+            "size": 136663,
+            "sha256": "d783d381ad7a41a5d800e7a9cdeedd3a057e675168ff804541dd9cad48302eb2"
+          }
+        },
+        "placeholder_note": ""
+      },
+      "match": {
+        "file_patterns": [
+          "^Patch_Xpand_AntiAmend_(Basic|House|Login|Plot|Riki|Scene|2D|Model)-.*_P\\.pak$"
+        ],
+        "exclude_file_patterns": [
+          "ZDorm"
+        ],
+        "content_any_patterns": [
+          "^Game/Content/Script/Resource/ResourceAmend\\.lua$",
+          "^Game/Content/Spine/Hero/Girl\\d+",
+          "^Game/Content/Characters/Girl/girl\\d+.*_d\\.(uasset|uexp|ubulk)$",
+          "^Game/Content/Blueprints/House/Character/HouseCharacterTemplate\\.",
+          "^Game/Content/Plot/CgPlot/Login_Plots/",
+          "^Game/Content/Blueprints/Plot/Plots/",
+          "^Game/Content/Settings/riki/Riki\\.txt$",
+          "^Game/Content/Blueprints/Character/InteractionShow/"
+        ],
+        "content_exclude_patterns": [
+          "^Game/Content/Characters/Girl/girl\\d+_01[a-z]?/girl\\d+_01[a-z]?_body01_skm\\.",
+          "^Game/Content/UI/UMG/DLC[1-4]/",
+          "^Game/Content/Blueprints/LevelTask/Level/DLC[1-4]Level/"
+        ],
+        "min_content_matches": 1
+      }
+    }
+  ]
+}
